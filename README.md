@@ -10,6 +10,15 @@ patching steps and known issues.
 **Found a bug?** [Report it](../../issues/new/choose): untranslated text, typos, overflow, crashes. Attaching a savestate
 helps most.
 
+## Screenshots
+
+<p>
+  <img src="docs/screenshots/01-track-select.png" alt="Track select" width="49%">
+  <img src="docs/screenshots/02-help.png" alt="Help" width="49%">
+  <img src="docs/screenshots/03-gameplay.png" alt="Gameplay" width="49%">
+  <img src="docs/screenshots/04-results.png" alt="Results" width="49%">
+</p>
+
 ## Translation status
 | Part | Status |
 |---|---|
